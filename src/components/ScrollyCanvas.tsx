@@ -65,7 +65,9 @@ export default function ScrollyCanvas() {
       // Object-fit: cover logic
       const hRatio = canvas.width / img.width;
       const vRatio = canvas.height / img.height;
-      const ratio = Math.max(hRatio, vRatio);
+      
+      // Multiply by 1.15 (15% zoom) to completely crop out the VEO watermark logo
+      const ratio = Math.max(hRatio, vRatio) * 1.15;
       
       const centerShift_x = (canvas.width - img.width * ratio) / 2;
       const centerShift_y = (canvas.height - img.height * ratio) / 2;
