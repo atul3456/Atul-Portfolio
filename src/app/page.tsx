@@ -6,7 +6,7 @@ import Contact from "@/components/Contact";
 
 export default function Home() {
   return (
-    <main className="bg-gradient-to-b from-black via-[#0a0a1a] to-[#0f0c29] min-h-screen text-white">
+    <main className="bg-gradient-to-b from-[#14080a] via-[#2a0815] to-[#140505] min-h-screen text-white">
       {/* Hero / Scrollytelling Section */}
       <ScrollyCanvas />
 

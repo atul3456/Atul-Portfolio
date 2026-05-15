@@ -14,8 +14,8 @@ export default function Projects() {
   return (
     <section className="min-h-screen text-white py-16 md:py-32 px-6 md:px-12 lg:px-24 relative overflow-hidden">
       {/* Background gradients for ambient glow */}
-      <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-900/20 rounded-full blur-[128px]" />
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-900/20 rounded-full blur-[128px]" />
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-rose-900/20 rounded-full blur-[128px]" />
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-amber-900/20 rounded-full blur-[128px]" />
 
       <div className="max-w-7xl mx-auto relative z-10">
         <motion.div
@@ -25,7 +25,7 @@ export default function Projects() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-4 tracking-tight">Featured Projects</h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mb-12 md:mb-16" />
+          <div className="w-24 h-1 bg-gradient-to-r from-rose-500 to-amber-500 mb-12 md:mb-16" />
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -61,7 +61,7 @@ export default function Projects() {
                     href={project.codeLink}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 text-sm font-medium text-white hover:text-blue-400 transition-colors"
+                    className="flex items-center gap-2 text-sm font-medium text-white hover:text-rose-400 transition-colors"
                   >
                     <GithubIcon />
                     Code
@@ -70,7 +70,7 @@ export default function Projects() {
                     href={project.liveLink}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 text-sm font-medium text-white hover:text-purple-400 transition-colors"
+                    className="flex items-center gap-2 text-sm font-medium text-white hover:text-amber-400 transition-colors"
                   >
                     <ExternalLink className="w-5 h-5" />
                     Live Preview

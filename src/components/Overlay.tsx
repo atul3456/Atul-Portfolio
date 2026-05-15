@@ -97,7 +97,7 @@ export default function Overlay({ progress }: OverlayProps) {
           </motion.h1>
           <motion.h1 
             style={{ opacity: name2Opacity, filter: name2Filter }}
-            className="absolute text-6xl md:text-9xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 drop-shadow-[0_0_30px_rgba(34,211,238,0.5)] uppercase"
+            className="absolute text-6xl md:text-9xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-orange-500 to-rose-600 drop-shadow-[0_0_30px_rgba(244,63,94,0.5)] uppercase"
           >
             Matrixed Atul
           </motion.h1>

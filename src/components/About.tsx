@@ -6,7 +6,7 @@ import { portfolioData } from "@/constants/portfolio";
 export default function About() {
   return (
     <section className="text-white py-16 md:py-32 px-6 md:px-12 lg:px-24 relative overflow-hidden border-t border-white/5">
-      <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-indigo-900/10 rounded-full blur-[120px] -translate-y-1/2 pointer-events-none" />
+      <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-rose-900/10 rounded-full blur-[120px] -translate-y-1/2 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto relative z-10">
         <motion.div
@@ -16,7 +16,7 @@ export default function About() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-4 tracking-tight">About Me</h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-indigo-500 to-cyan-500 mb-12 md:mb-16" />
+          <div className="w-24 h-1 bg-gradient-to-r from-rose-500 to-amber-500 mb-12 md:mb-16" />
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -71,9 +71,9 @@ export default function About() {
             
             <div className="p-4 md:p-6 font-mono text-[11px] sm:text-xs md:text-sm leading-loose overflow-x-auto whitespace-pre">
               <pre>
-                <span className="text-purple-400">const</span>{" "}
-                <span className="text-blue-400">atul</span>{" "}
-                <span className="text-purple-400">=</span> {"{"}
+                <span className="text-rose-400">const</span>{" "}
+                <span className="text-amber-400">atul</span>{" "}
+                <span className="text-rose-400">=</span> {"{"}
                 <br />
                 {"  "}name: <span className="text-green-400">"Atul Vishwakarma"</span>,
                 <br />
